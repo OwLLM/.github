@@ -2,13 +2,15 @@
 
 <img src="https://raw.githubusercontent.com/OwLLM/owllm/main/assets/OWLLM_Hero.png" alt="OWLLM" width="360" />
 
-# The AI workstation — not another AI tab
+# Your AI. Your companion. Your world.
 
-**Run the model. Build the team. Give it tools. Verify the result. Operate the machines.**
+**OWLLM means Orchestrated Workflow for Large Language Models.**
 
-OWLLM brings local inference, cloud models, coding agents, visual agent teams,
-model training, a shared browser, release automation, messaging, and remote
-devices into one cross-platform desktop application.
+**Meet your companion. Build the team. Choose the model. Verify the result. Play.**
+
+OWLLM brings a conversational companion, local and cloud models, coding agents,
+visual teams, model training, a shared browser, messaging, remote devices and
+an animated world into one cross-platform desktop application.
 
 [![Latest release](https://img.shields.io/github/v/release/OwLLM/owllm?display_name=tag&sort=semver&style=for-the-badge&label=Latest&color=3ec5d8)](https://github.com/OwLLM/owllm/releases/latest)
 [![Windows, Linux, macOS](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20macOS-shipping-2ea043?style=for-the-badge)](#download-owllm)
@@ -16,6 +18,7 @@ devices into one cross-platform desktop application.
 [![License](https://img.shields.io/badge/license-proprietary-f0883e?style=for-the-badge)](#license)
 
 [**Download**](#download-owllm) ·
+[**Meet your companion**](#meet-your-companion) ·
 [**See the workstation**](#see-the-workstation) ·
 [**Why it is different**](#the-killer-idea-place-each-part-where-it-belongs) ·
 [**Compare**](#owllm-vs-vs-code-vs-openclaw)
@@ -111,6 +114,48 @@ have stable release packages; Lima isolation on macOS and bubblewrap isolation
 on Linux remain **beta**.
 
 ---
+
+<a id="meet-your-companion"></a>
+
+## 🦉 Meet your companion — your front door to OwLLM
+
+**Pick a face. Choose a voice. Put your AI to work.**
+
+Your companion brings conversation and action together: type a request, dictate it
+with the microphone, hear a reply, and stay close to the project you are working on.
+Choose a bundled character, model and voice, adjust sound and motion, and keep the
+resizable companion beside your work.
+
+With a supported model/provider path, the companion can navigate the app, create
+and update projects, and start an agent run. It can explain the workspace and
+summarize project replies aloud. Attach documents, audio or images; image
+understanding depends on the selected model.
+
+Connect **Telegram, WhatsApp, Discord, Slack, Email or LINE** and let your chosen
+companion answer through the bridges you enable. One familiar character, across
+your desktop and connected conversations.
+
+### 🎨 Build your own companion — planned
+
+**Your character. Your personality. Your way of working.**
+
+Today you can choose from the bundled companions and customize their model,
+voice and behaviour settings. The next step is a creator workflow for making
+your own companion and sharing it through the marketplace. **Custom character
+creation and companion publishing are planned; they are not available in the
+current character picker.**
+
+## 🎮 Play — give your work a world
+
+Watch agent activity come alive in an animated workspace: agents move, speak
+and react to the same events that drive real runs. Completed runs populate a
+quest board and earn XP. Explore themed rooms, or try the labelled demo to
+see the world in motion.
+
+The **World Map** adds fleet presence, community conversation and a Solar-System
+explorer. These playful surfaces are experimental; the standalone character
+editor and model arena remain planned. The working projects, models and agents
+are the same ones you use elsewhere in OwLLM.
 
 ## Why OWLLM exists
 
@@ -405,6 +450,7 @@ assumed from a model name.
 |---|---|
 | **Shipping** | Windows x64, Linux x86-64 and ARM64 AppImage/`.deb`/`.rpm`, and a universal macOS `.dmg` (Apple Silicon + Intel); Coding, teams, Studio, local inference modules, browser, Notebook/memory, verification, model workshop, bridges, and opt-in Fleet Control are present in the released application. |
 | **Beta** | Lima isolation on macOS and bubblewrap isolation on Linux require more hardening than the proven Windows/WSL2 path. Platform-specific provider CLIs and model formats may also impose their own limits. |
+| **Planned** | Build your own companion and publish custom companions to the marketplace. The current picker offers bundled characters. |
 | **Experimental** | Gamify and the agent-driven world surfaces explore a more visual way to operate the same dispatch system. They are not presented as production release infrastructure. |
 
 The [latest release](https://github.com/OwLLM/owllm/releases/latest) is the
