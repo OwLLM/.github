@@ -2,15 +2,15 @@
 
 <img src="https://raw.githubusercontent.com/OwLLM/owllm/main/assets/OWLLM_Hero.png" alt="OWLLM" width="360" />
 
-# Your AI. Your companion. Your world.
+# OwLLM · Build your own AI team
 
 **OWLLM means Orchestrated Workflow for Large Language Models.**
 
-**Meet your companion. Build the team. Choose the model. Verify the result. Play.**
+**Run a model on your GPU. Put agents to work on your laptop. Check the result before you ship.**
 
-OWLLM brings a conversational companion, local and cloud models, coding agents,
-visual teams, model training, a shared browser, messaging, remote devices and
-an animated world into one cross-platform desktop application.
+OwLLM is a free, local-first AI workstation for Windows, macOS and Linux. Mix local GGUF models, cloud APIs and supported subscriptions on one team. Give each agent a role, a set of tools and a project it can remember.
+
+[**Try the guided demo**](https://owllm.app/#tour) · [**★ Star OwLLM on GitHub**](https://github.com/OwLLM/owllm) · [**MCP trial results**](https://github.com/OwLLM/owllm#mcp-trial)
 
 [![Latest release](https://img.shields.io/github/v/release/OwLLM/owllm?display_name=tag&sort=semver&style=for-the-badge&label=Latest&color=3ec5d8)](https://github.com/OwLLM/owllm/releases/latest)
 [![Windows, Linux, macOS](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20macOS-shipping-2ea043?style=for-the-badge)](#download-owllm)
@@ -114,6 +114,18 @@ have stable release packages; Lima isolation on macOS and bubblewrap isolation
 on Linux remain **beta**.
 
 ---
+
+## From a click to a checked change
+
+Select a control in a supported React project with **GUI Builder**. Ask your agent to make it wider. Adjust the layout by hand, inspect the diff and run your project’s tests. Save the control to your personal library for the next project.
+
+[![A GPU workstation serves a local model to agents running on a laptop](https://raw.githubusercontent.com/OwLLM/owllm/main/assets/owllm-workflow.svg)](https://owllm.app/solutions/local-llm-app/)
+
+### What we measured with one local model
+
+In a **development trial** on Gemma 4 E4B, a read-only script with a prompt hint found the longest of 12 synthetic files in **2 model rounds instead of 13**. Total prompt tokens fell from 181,900 to 20,082. A separate MCP discovery test reduced the first prompt from 15,882 to 9,520 tokens while increasing average rounds from 1.1 to 2.4. That test used real tool definitions and simulated replies.
+
+[See the setup, limits and results](https://github.com/OwLLM/owllm#mcp-trial) · [Download the trial data](https://raw.githubusercontent.com/OwLLM/owllm/main/assets/mcp-trial.json)
 
 <a id="meet-your-companion"></a>
 
