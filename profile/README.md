@@ -1,31 +1,28 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/OwLLM/owllm/main/assets/OWLLM_Hero.png" alt="OWLLM" width="360" />
+<img src="https://raw.githubusercontent.com/OwLLM/owllm/main/assets/OWLLM_Hero.png" alt="OWLLM" width="132" />
 
-# OwLLM · Build your own AI team
+# OwLLM · Your whole fleet. One AI team.
 
-**OWLLM means Orchestrated Workflow for Large Language Models.**
+**Build software on the machines that run it. Support customers from your phone. Give each social account its own agent and schedule.**
 
-**Run a model on your GPU. Put agents to work on your laptop. Check the result before you ship.**
+OwLLM stands for Orchestrated Workflow for Large Language Models. Choose a local GGUF model, a subscription or a cloud API for each role. Your team shares project rules and remembers decisions between runs.
 
-OwLLM is a free, local-first AI workstation for Windows, macOS and Linux. Mix local GGUF models, cloud APIs and supported subscriptions on one team. Give each agent a role, a set of tools and a project it can remember.
-
-[**Try the guided demo**](https://owllm.app/#tour) · [**★ Star OwLLM on GitHub**](https://github.com/OwLLM/owllm) · [**MCP trial results**](https://github.com/OwLLM/owllm#mcp-trial)
-
-[![Latest release](https://img.shields.io/github/v/release/OwLLM/owllm?display_name=tag&sort=semver&style=for-the-badge&label=Latest&color=3ec5d8)](https://github.com/OwLLM/owllm/releases/latest)
-[![Windows, Linux, macOS](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20macOS-shipping-2ea043?style=for-the-badge)](#download-owllm)
-[![Local + cloud + subscriptions](https://img.shields.io/badge/models-local%20%2B%20cloud%20%2B%20subscriptions-8957e5?style=for-the-badge)](#bring-the-model-that-fits-the-job)
-[![License](https://img.shields.io/badge/license-proprietary-f0883e?style=for-the-badge)](#license)
-
-[**Download**](#download-owllm) ·
-[**Meet your companion**](#meet-your-companion) ·
-[**See the workstation**](#see-the-workstation) ·
-[**Why it is different**](#the-killer-idea-place-each-part-where-it-belongs) ·
-[**Compare**](#owllm-vs-vs-code-vs-openclaw)
+[**Open the app demo**](https://owllm.app/app-demo/index.html) · [**Free desktop downloads**](#download-owllm) · [**★ Star OwLLM on GitHub**](https://github.com/OwLLM/owllm)
 
 </div>
 
----
+[![Example Telegram exchange about a camera reconnect bug. The Jetson and MacBook pass. The Windows office PC is offline, so the team holds the rollout. Open the full sample Devices screen.](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-fleet-example.png)](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-devices.png)
+
+**From Telegram to the lab.** Link your companion to a project. Its team can inspect logs, change code and run tests on permitted Windows, macOS and Linux computers over an encrypted connection. Background commands leave the customer’s desktop free. The conversation and machines above are examples.
+
+| What you ask your team | How it works |
+| --- | --- |
+| “Find the first camera error on both inspection PCs.” | Run commands on paired computers while their owners keep using the keyboard and mouse. [See the Devices screen](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-devices.png). |
+| “Show me the warning in the vendor’s app.” | With permission, [Medusa Desk](https://owllm.app/solutions/ai-remote-desktop-control/) lets the team see and operate the remote desktop. |
+| “The PC won’t start. Does the firmware see the drive?” | A connected [hardware KVM](https://owllm.app/solutions/kvm-ai-agent/) gives the team a view of the boot screen before the operating system loads. |
+
+[**Two LinkedIn accounts**](#two-accounts-on-the-same-social-network) · [**USB and recovery**](#take-owllm-into-the-field) · [**Companions**](#meet-your-companion) · [**Benchmarks**](#trials) · [**License**](#license)
 
 ## Download OWLLM
 
@@ -115,17 +112,53 @@ on Linux remain **beta**.
 
 ---
 
-## From a click to a checked change
+## Two accounts on the same social network
 
-Select a control in a supported React project with **GUI Builder**. Ask your agent to make it wider. Adjust the layout by hand, inspect the diff and run your project’s tests. Save the control to your personal library for the next project.
+Give **Studio** the product launch and **Field notes** the site visit report. Each LinkedIn account has a separate browser session, calendar and instructions. Set one to prepare drafts for review and authorize publishing separately on a connected channel.
 
-[![A GPU workstation serves a local model to agents running on a laptop](https://raw.githubusercontent.com/OwLLM/owllm/main/assets/owllm-workflow.svg)](https://owllm.app/solutions/local-llm-app/)
+![Schedule preview with two LinkedIn accounts. Field notes has its own calendar with Prepare a draft selected.](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-social-schedule.png)
 
-### What we measured with one local model
+**Watch a real scheduled run.** On a Jetson Orin NX, OwLLM used Gemma on a paired notebook to prepare a LinkedIn post. The first scheduled review failed. A tighter brief limited the post to approved facts and 50 words. The next run delivered a 33-word draft. Nothing was posted.
 
-In a **development trial** on Gemma 4 E4B, a read-only script with a prompt hint found the longest of 12 synthetic files in **2 model rounds instead of 13**. Total prompt tokens fell from 181,900 to 20,082. A separate MCP discovery test reduced the first prompt from 15,882 to 9,520 tokens while increasing average rounds from 1.1 to 2.4. That test used real tool definitions and simulated replies.
+[Watch from 6:52](https://owllm.app/recordings/social/session.mp4#t=412) · [Read the recorded run details](https://owllm.app/recordings/social/evidence.json)
 
-[See the setup, limits and results](https://github.com/OwLLM/owllm#mcp-trial) · [Download the trial data](https://raw.githubusercontent.com/OwLLM/owllm/main/assets/mcp-trial.json)
+## Take OwLLM into the field
+
+**Working Windows PC** · [OwLLM Go](https://owllm.app/solutions/portable-ai-usb/) keeps your models, settings and app history on a USB drive. Bring a local model to a trusted site PC and work offline. Windows and other tools can still keep local records.
+
+**PC won’t boot** · Nightwatch is a separate **prototype** for x64 UEFI machines. Start Windows PE for startup and system file repair or Linux SystemRescue for drive inspection and file recovery. You decide when repair starts.
+
+![Nightwatch prototype menu rendering from the boot theme. Choose Windows Rescue, Linux Rescue or the internal drive.](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-nightwatch.png)
+
+*Boot menu rendering from the Nightwatch theme. The optional Rescue Link reports a read-only drive inventory to a designated OwLLM computer.*
+
+## Which supplier can deliver on time?
+
+![Supplier comparison. The researcher extracts both quotes. The critic catches the four-day delay. The writer recommends A and flags missing shipping fees.](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-research-example.png)
+
+Try **Research** in the [guided demo](https://owllm.app/#tour). Check why the cheaper supplier misses the deadline and what the team still needs to confirm.
+
+## Fix a layout with your agent
+
+![Example project. The orchestrator sets phone and desktop requirements. The coder uses a paired desktop model, applies the fix and runs tests on the laptop. The critic reviews both layouts and the test results.](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-coding-example.png)
+
+In **GUI Builder**, select the control in a supported React project. Ask your agent to fix it, refine the spacing yourself and check the diff. The shared browser lets you inspect the layout at phone and desktop widths.
+
+![GUI Builder with the Save profile button selected. Its label, position, size and colours are editable in the inspector.](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-gui-builder.png)
+
+<a id="trials"></a>
+
+## In development · How much text does the model need?
+
+![Code-driven file scan. Direct reads used 181,900 prompt tokens over 13 rounds. A JavaScript loop used 20,082 over 2 rounds, saving 89% across the task.](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-scan-example.png)
+
+Gemma wrote a short JavaScript loop after a prompt hint. OwLLM ran the loop in a read-only sandbox and returned the result. That kept the contents of 12 synthetic files out of later prompts. This experiment used a built-in file reader with connected MCP servers disabled.
+
+**A separate MCP trial** tested how Gemma finds a tool. OwLLM sent six server names up front and let Gemma search for matching tools. Deferring 36 definitions cut the first prompt from 15,882 to 9,520 tokens. Searching increased average rounds from 1.1 to 2.4. We used real definitions and simulated replies.
+
+![MCP discovery reduced first-request input tokens by 40.1% across 16 attempts per mode, with more rounds per task.](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-discovery-example.png)
+
+[Compare both trials and their limits](https://github.com/OwLLM/owllm#mcp-trial) · [Download the data](https://raw.githubusercontent.com/OwLLM/owllm/main/assets/mcp-trial.json)
 
 <a id="meet-your-companion"></a>
 
@@ -169,32 +202,9 @@ explorer. These playful surfaces are experimental; the standalone character
 editor and model arena remain planned. The working projects, models and agents
 are the same ones you use elsewhere in OwLLM.
 
-## Why OWLLM exists
+## Where the work runs
 
-The AI landscape is split into excellent but separate products:
-
-- Editors help a coding agent change a repository.
-- Self-hosted gateways put an assistant in chat applications.
-- Local-model tools download and serve models.
-- Training tools adapt models.
-- Remote-control tools operate other computers.
-
-OWLLM is the connective tissue. It treats the **model**, **agent runtime**,
-**tools**, **project memory**, **verification**, and **machines** as parts of one
-system. A local model and a cloud subscription can sit in the same team. A GPU
-workstation can serve the model while a safer machine runs the agents. A
-browser specialist can test the site while a critic checks the implementation
-and a rule-based publisher refuses to ship a failing build.
-
-This is not “chat with more buttons.” It is a desktop control plane for doing
-work with models.
-
----
-
-## The killer idea: place each part where it belongs
-
-Most AI applications assume the model, agent, tools, and files all live in the
-same place. OWLLM separates them deliberately.
+Choose the model, the tools and the computer independently. A laptop can run the project tests while a desktop handles inference.
 
 | Layer | Put it where it makes sense |
 |---|---|
@@ -204,7 +214,7 @@ same place. OWLLM separates them deliberately.
 | **Control** | Project rules, role-specific permissions, live steering, Notebook steps, memory, and explicit approval boundaries. |
 | **Proof** | A real verification command, a critic verdict, visible diffs, and a deterministic publisher. |
 
-### Split the brains from the GPU
+### Connect your laptop to a GPU desktop
 
 Run native GPU inference on the strongest machine and run tool-using agents
 somewhere safer. OWLLM can expose its inference server over an
@@ -231,7 +241,7 @@ where the provider path supports it.
 
 ## See the workstation
 
-### Coding is a command center, not a chat sidebar
+### Inspect the files, browser and test results together
 
 <img src="https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-coding.png?v=1" alt="OWLLM Coding command center with GitHub projects, local actions, and persistent conversations" width="100%" />
 
@@ -268,6 +278,9 @@ adapters, and export practical GGUF variants.
 These are captures of the shipping desktop application, not design mockups.
 
 ---
+
+<details>
+<summary><b>Explore coding, team handoffs, local training and connected devices</b></summary>
 
 ## Coding: from request to verified change
 
@@ -374,6 +387,11 @@ or media actions. Fleet Control and KVM control ship off by default.
 
 ---
 
+</details>
+
+<details>
+<summary><b>Compare OwLLM, VS Code and OpenClaw</b></summary>
+
 ## OWLLM vs VS Code vs OpenClaw
 
 These products overlap, but they begin from different jobs. The useful question
@@ -414,7 +432,9 @@ The comparison is based on the products’ current first-party documentation:
 
 ---
 
-## Safety is architecture, not a slogan
+</details>
+
+## Project permissions and isolation
 
 OWLLM combines several boundaries because no single guard is enough:
 
