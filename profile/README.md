@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/OwLLM/owllm/main/assets/OWLLM_Hero.png" alt="OWLLM" width="132" />
+<img src="https://raw.githubusercontent.com/OwLLM/owllm/main/assets/OWLLM_Hero.png" alt="OWLLM" width="600" />
 
 # OwLLM · Your whole fleet. One AI team.
 
+**Orchestrated Workflow for Large Language Models**
+
 **Build software on the machines that run it. Support customers from your phone. Give each social account its own agent and schedule.**
 
-OwLLM stands for Orchestrated Workflow for Large Language Models. Choose a local GGUF model, a subscription or a cloud API for each role. Your team shares project rules and remembers decisions between runs.
+Choose a local GGUF model, a subscription or a cloud API for each role. Your team shares project rules and remembers decisions between runs.
 
 [**Open the app demo**](https://owllm.app/app-demo/index.html) · [**Free desktop downloads**](#download-owllm) · [**★ Star OwLLM on GitHub**](https://github.com/OwLLM/owllm)
 
@@ -312,11 +314,11 @@ another editor window.
 
 ## Agent teams that show their work
 
-An OWLLM team is not a group chat with role names. It is an execution graph:
-roles have tool scopes, skills, memory, model assignments, and allowed
-handoffs. The orchestrator can delegate to specialists in parallel, then
-integrate their results. The run view shows which agent acted, what it called,
-what it wrote, and what verdict it reached.
+OwLLM stands for **Orchestrated Workflow for Large Language Models**. You choose
+each agent’s model, tools, skills, memory and who it can hand work to.
+The orchestrator can assign work to several specialists in parallel and combine
+their results. The run view shows which tools each agent used, what it wrote
+and what it concluded.
 
 Built-in starting points cover software, research, personal operations, data,
 content, and web automation. Teams can be edited or assembled from a brief.
